@@ -13,7 +13,7 @@ const ChatForm = () => {
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
 
   const [input, setInput] = useState("");
-  const [messages, setMessages] = useState<MessageProp[]>([])
+  // const [messages, setMessages] = useState<MessageProp[]>([])
 
   // ✅ Auto-expand textarea height dynamically (up to 3 rows)
   useEffect(() => {
@@ -41,7 +41,7 @@ const ChatForm = () => {
 
     ws.onmessage = (event) => {
       const data = JSON.parse(event.data)
-      setMessages((prev) => [...prev, ...data])
+      // setMessages((prev) => [...prev, ...data])
     }
 
     return () => {
