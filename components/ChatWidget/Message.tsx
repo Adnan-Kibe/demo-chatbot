@@ -28,17 +28,17 @@ const Message = ({ id, sender, content, timestamp }: MessageProp) => {
         }}
         className={`flex w-full ${
           isUser ? "justify-end" : "justify-start"
-        } mb-2`}
+        } mb-1.5`}
       >
         <div
-          className={`max-w-[75%] p-3 rounded-2xl shadow-sm
+          className={`max-w-[90%] p-1.5 shadow-sm
           ${
             isUser
-              ? "bg-blue-600 text-white rounded-br-none"
-              : "bg-green-800 text-gray-100 rounded-bl-none"
+              ? "bg-[#808000] text-white rounded-br-none"
+              : "bg-[#1A1A00] text-gray-100 rounded-bl-none"
           }`}
         >
-          <div className="text-sm wrap-break-word">
+          <div className="text-[13px] wrap-break-word">
             <div className="overflow-x-auto">
               <ReactMarkdown
                 remarkPlugins={[remarkGfm]}
@@ -89,17 +89,17 @@ const Message = ({ id, sender, content, timestamp }: MessageProp) => {
                     />
                   ),
                   p: ({ node, ...props }) => (
-                    <p className="mb-3 leading-relaxed text-gray-100" {...props} />
+                    <p className="mb-1.5 leading-relaxed text-gray-100" {...props} />
                   ),
                   ul: ({ node, ...props }) => (
                     <ul
-                      className="list-disc ml-5 mb-3 space-y-1 text-gray-100"
+                      className="list-disc ml-5 mb-1.5 space-y-1 text-gray-100"
                       {...props}
                     />
                   ),
                   ol: ({ node, ...props }) => (
                     <ol
-                      className="list-decimal ml-5 mb-3 space-y-1 text-gray-100"
+                      className="list-decimal ml-5 mb-1.5 space-y-1 text-gray-100"
                       {...props}
                     />
                   ),
@@ -109,7 +109,7 @@ const Message = ({ id, sender, content, timestamp }: MessageProp) => {
               </ReactMarkdown>
             </div>
           </div>
-          <p className="text-[10px] text-gray-300  text-right">{formattedTime}</p>
+          <p className="text-[12px] text-gray-300  text-right">{formattedTime}</p>
         </div>
       </motion.div>
     </AnimatePresence>

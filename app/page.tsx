@@ -4,7 +4,7 @@ import { ChatWidgetProp } from '@/components/ChatWidget/store/constant'
 const HomePage = () => {
   const chatWidget: ChatWidgetProp = {
     position: 'bottom-right',
-    color: "#22c55e",
+    color: "#808000",
     name: "Customer Service"
   }
   return (

@@ -76,7 +76,7 @@ const ChatForm = () => {
 
       {/* Input Area */}
       <div className="border-t bg-gray-50 px-3 py-2">
-        <div className="flex items-end gap-2 bg-white rounded-full shadow-sm border px-3 py-1.5">
+        <div className="flex items-end gap-2 bg-white rounded-md shadow-sm border px-1.5 py-1.5">
           <textarea
             ref={textareaRef}
             rows={1}
@@ -91,12 +91,12 @@ const ChatForm = () => {
                 setInput((prev) => prev + "\n");
               }
             }}
-            placeholder="Type your message..."
-            className="flex-1 resize-none overflow-y-auto rounded-lg px-4 py-2 outline-none text-sm text-gray-700 placeholder-gray-400 bg-transparent transition-[height] duration-200 ease-in-out"
+            placeholder="Ask Anything . . ."
+            className="flex-1 resize-none overflow-y-auto px-1.5 py-2 outline-none text-sm text-gray-700 placeholder-gray-400 placeholder:text-[13px] bg-transparent transition-[height] duration-200 ease-in-out"
           />
           <button
             onClick={handleSend}
-            className="bg-green-500 text-white rounded-full p-2 hover:bg-green-600 transition-colors"
+            className="bg-black text-white rounded-full p-2 hover:bg-[#808000] hover:cursor-pointer transition-colors"
           >
             <BiSend size={18} />
           </button>

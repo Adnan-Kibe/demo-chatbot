@@ -28,10 +28,10 @@ const ChatWidget = ({ position = "bottom-right", color, name }: ChatWidgetProp) 
             whileTap={{ scale: 0.9 }}
             transition={{ type: "spring", stiffness: 300, damping: 20 }}
             onClick={handleOpen}
-            className={`border p-4 rounded-full text-white `}
+            className={`border p-2 rounded-full text-white `}
             style={{ backgroundColor: color }}
           >
-            <MessageCircle size={28} />
+            <MessageCircle size={30} />
           </motion.div>
         )}
         {isOpen && (
@@ -46,31 +46,31 @@ const ChatWidget = ({ position = "bottom-right", color, name }: ChatWidgetProp) 
               damping: 18,
               duration: 0.3,
             }}
-            className="w-[525px] h-[625px] rounded-lg shadow-2xl flex flex-col overflow-hidden"
+            className="w-[400px] h-[625px] shadow-2xl flex flex-col overflow-hidden"
             style={{ backgroundColor: color }}
           >
             <div className="flex flex-col p-1 m-1">
               <div className="flex justify-between ml-2">
                 <h2 className="text-md capitalize font-semibold">{name}</h2>
                 <motion.div
-                  whileHover={{ scale: 1.2 }}
+                  whileHover={{ scale: 1 }}
                   whileTap={{ scale: 0.9 }}
                   onClick={handleOpen}
-                  className="flex items-center px-2 py-1 rounded-sm hover:bg-red-500 hover:text-white  "
+                  className="flex items-center px-2 py-1 hover:rounded-sm hover:cursor-pointer hover:text-white   "
                 >
-                  <X size={18} />
+                  <X size={14} />
                 </motion.div>
               </div>
               <div className="flex items-center gap-1 text-sm ml-2">
                 {/* Status Indicator */}
                 <span
-                  className={`inline-block w-2.5 h-2.5 rounded-full ${
+                  className={`inline-block w-1.5 h-1.5 rounded-full ${
                     isConnected ? "bg-green-400" : "bg-red-500"
                   }`}
                 ></span>
 
                 {/* Status Text */}
-                <span>{isConnected ? "Connected" : "Disconnected"}</span>
+                <span className="text-[#FFEEE6] text-[12px]">{isConnected ? "Connected" : "Disconnected"}</span>
               </div>
             </div>
 
